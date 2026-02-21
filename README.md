@@ -1,6 +1,3 @@
-Here is a **clean, professional GitHub README** for your project.
-
-You can **copy-paste directly** into `README.md`.
 
 ---
 
